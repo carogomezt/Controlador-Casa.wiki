@@ -2,11 +2,15 @@
 
 Para poder utilizar este sofware debe tener instalado python en su computador también debe descargar y poner en una misma carpeta los archivos proyecto.py y control.py.
 Por medio de la cmd de su computador acceda a la carpeta en la cual guardo estos archivos por medio del comando:
+
 > cd (nombre de la carpeta) 
+
 Nota: No incluir los paréntesis.
 Después de ingresar en la carpeta debe ejecutar el archivo proyecto. py con el siguiente comando:
+
 	>python proyecto.py   		------> si lo ejecuta desde linux
 	>proyecto.py 			------> si lo ejecuta desde windows
+
 A Continuación se muestra una imagen ejecutandolo desde windows 10:
 
 
@@ -14,7 +18,9 @@ Al ejecutar este comando le aparecerá la siguiente información:
 
 En esta imagen se puede observar los objetos que actualmente se pueden controlar desde este software, el control de estos objetos consiste en encenderlos o apagarlos, y verificar su estado actual. Las órdenes no deben contener tildes.
 Las órdenes que se podrán introducir deberán tener mínimo la siguiente estructura:
+
 > (orden)  (nombre del objeto) (lugar de ubicación del objeto)
+
 orden : es la acción que la persona desea realizar con el objeto, esta acción deberá ser escrita de una forma formal, es decir no se admiten términos como: abreme o ciérrame.
 nombre del objeto: es el nombre del objeto que se desea controlar, este nombre no es igual al nombre que sale anteriormente, por ejemplo en la imagen anterior sale ventanasala, por ejemplo si usted desea abrir la ventana de la sala su orden podría ser : abrir la ventana de la sala, es decir usando un lenguaje natural.
 lugar de ubicación del objeto:  Este es el lugar en donde se encuentra el objeto, algunos objetos no requieren este atributo ya que se puede acceder a un grupo común directamente.
